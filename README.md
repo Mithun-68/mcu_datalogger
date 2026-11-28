@@ -4,6 +4,8 @@ A custom *MCU-based datalogger* board designed in **KiCad 10**. This project was
 
 The board is designed to record readings from external sensors and store each reading with the date and time. An ATmega328P microcontroller communicates with a DS1337 real-time clock and two 24LC1025 EEPROMs over I²C. Together, the EEPROMs provide 256 KiB of storage and retain saved records when power is removed.
 
+**Project status:** Schematic and PCB layout complete. Hardware untested.
+
 ## Screenshots & Renders
 
 ### 4-Layer Board
