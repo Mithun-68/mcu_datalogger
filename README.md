@@ -1,66 +1,52 @@
 # MCU Datalogger (KiCad Project)
 
-A custom MCU-based datalogger board designed in **KiCad 10.0**. This project was built as part of the **PCB Design with KiCad by Peter Dalmaris** course on Udemy to practice real-world schematic capture, PCB layout, and multi-layer board design.
+A custom *MCU-based datalogger* board designed in **KiCad 10**. This project was built as part of the *PCB Design with KiCad by Peter Dalmaris* course on Udemy to practice real-world schematic capture, PCB layout, and multi-layer board design.
 
-The board reads sensor data and saves timestamped logs to external non-volatile memory using a Real-Time Clock (RTC).
-
----
+The board is designed to record readings from external sensors and store each reading with the date and time. An ATmega328P microcontroller communicates with a DS1337 real-time clock and two 24LC1025 EEPROMs over I²C. Together, the EEPROMs provide 256 KiB of storage and retain saved records when power is removed.
 
 ## Screenshots & Renders
 
 ### 4-Layer Board
 ![4-Layer PCB Top 3D](assets/PCB_3D_top.png)
-*Final 3D Render of 4-layer design with dedicated inner GND and Power planes.*
+<sub><i>Top view of the 4-layer board showing component placement and connector labels.</i></sub>
 
 ### 2-Layer vs. 4-Layer Evolution
-I initially routed this board on 2 layers and later updated it to a 4-layer stackup to improve power distribution and signal integrity. Both versions are preserved in the Git history:
+I first routed the board on 2 layers, then created a 4-layer version of the same circuit. Both versions are preserved in the Git history:
 
-* **`main` / `4-layer` branch:** Final production layout using a 4-layer stackup (Top / GND Plane / VCC Plane / Bottom).
-* **`2-layer` branch:** Original 2-layer prototype with routed power traces.
+* **`main` / `4-layer` branch:** Final 4-layer layout (Top / GND Plane / VCC Plane / Bottom).
+![4-Layer PCB Layout](assets/4_layer_PCB_layout.png)
+<sub><i>Front copper traces are shown in red. The inner layers carry ground (GND) and power (VCC).</i></sub>
+* **`2-layer` branch:** Original 2-layer layout with routed power traces.
 ![2-Layer PCB Layout](assets/2_layer_PCB_layout.png)
-*2-Layer PCB Layout with Red Tracks as Front Copper and Blue Tracks as Back Copper.*
+<sub><i>Red traces run on the front copper layer and blue traces run on the back.</i></sub>
 
 ### Schematic
 ![Schematic of the MCU Datalogger](assets/schematic.svg)
-*Schematic of the MCU Datalogger in KiCad 10.0*
-  
----
+![Connectors Schematic](assets/Connectors_schematic.svg)
+<sub><i>Schematics of the MCU Datalogger in KiCad 10</i></sub>
 
 ## Main Features & Components
 
-* **Microcontroller:** Core MCU to manage sensors and memory logging.
-* **Real-Time Clock (RTC):** Dedicated RTC chip with battery backup for accurate timestamping.
-* **Non-Volatile Memory:** External memory chip to safely retain logs during power-down.
-* **Power Net Class:** Custom net class rules applied to `/VCC` and `GND` traces for wider power routing and proper clearances.
-* **4-Layer Stackup:** Continuous inner Ground plane (Layer 2) and Power plane (Layer 3) to keep power clean and noise low.
+* **Microcontroller:** ATmega328P-AU with an external 16 MHz crystal.
+* **Real-Time Clock (RTC):** DS1337 with a 32.768 kHz crystal provides the date and time for log entries.
+* **Log Storage:** Two 24LC1025 I²C EEPROMs provide 2 Mbit (256 KiB) of non-volatile storage.
+* **Interfaces:** An I²C header for external devices, 7 digital GPIO lines (D2-D8), a UART header for serial communication, and a 6-pin ICSP header for programming the MCU.
+* **4-Layer Stackup:** Layer 2 provides the ground reference (GND), and Layer 3 distributes power (VCC).
 
----
+## Manufacturing & Design Trade-offs
 
-### Manufacturing & Design Trade-offs (PCBWay Quote Comparison)
+I compared PCBWay fabrication quotes for five boards of each design, using the same board dimensions (52.83 mm × 34.31 mm) and standard fabrication options.
 
-I quoted both board designs on **pcbway.com** (52.83 mm × 34.31 mm standard options, 5 pcs) to evaluate cost versus performance:
+| PCB layout | Quoted price for 5 boards | Quoted fabrication time |
+|---|---:|---:|
+| 2-layer | ~$5.00 | ~24 hours |
+| 4-layer | ~$31.16 | ~4–5 days |
 
-* **2-Layer Board:** **~$5.00**
-  * **Pros:** Extremely cheap to manufacture, fast prototyping turnaround, fine for simple low-speed routing, and quick manufacturing (~24 hours).
-  * **Cons:** Harder to route clean power/GND return paths, higher potential for noise and EMI.
-* **4-Layer Board:** **~$31.16**
-  * **Pros:** Solid internal `GND` and `VCC` planes provide excellent signal integrity, low-noise power delivery, and easier trace routing.
-  * **Cons:** Over 6x higher manufacturing cost, slightly longer production lead times (~4-5 days).
+**Conclusion:** The 2-layer layout was the lower-cost option for prototyping. I developed the 4-layer version to practice routing with inner GND and VCC layers and to compare how the stackup changed power distribution and signal routing.
 
-**Conclusion:** The 2-layer version is great for a budget prototype, but the 4-layer stackup is worth the extra cost for a production board to ensure stable MCU and memory operation.
+## Key Skills Practiced
 
----
-
-## Acknowledgements & Course Credit
-
-This project was built following the **PCB Design with KiCad by Peter Dalmaris** course on Udemy. 
-
-**Key skills practiced:**
 * Schematic capture and footprint assignment in KiCad 10.0.
 * Routing 2-layer and 4-layer PCB stackups.
 * Setting up custom Net Classes for power rails.
 * Managing EDA files and PCB branch merges using Git and GitHub Desktop.
-
----
-
-**Designed by Mithun**
