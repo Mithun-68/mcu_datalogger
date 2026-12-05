@@ -4639,6 +4639,17 @@
 				)
 			)
 		)
+		(property "MPN" "APHBM2012LVBDZGKC"
+			(at 172.72 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "392415a9-cc70-4c0e-9046-1254b5cc5367")
 		)
@@ -4721,6 +4732,17 @@
 		)
 		(property "Purpose" ""
 			(at 154.94 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805X106K9RAC3317"
+			(at 154.94 72.39 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4977,6 +4999,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-SNE96L"
+			(at 97.79 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ac21ccaf-b66a-4fba-bc83-f04b956d6a6a")
 		)
@@ -5049,6 +5082,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 248.92 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 248.92 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5135,6 +5179,17 @@
 		)
 		(property "Purpose" ""
 			(at 182.88 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-SNE96L"
+			(at 182.88 85.09 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5313,6 +5368,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-SNE96L"
+			(at 93.98 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6c53871a-1451-4f8d-af89-8d08b9282223")
 		)
@@ -5405,6 +5471,17 @@
 				)
 			)
 		)
+		(property "MPN" "C0805X106K9RAC3317"
+			(at 254 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0a384cb1-e532-472e-9bd9-2ccbd39d13f7")
 		)
@@ -5489,6 +5566,17 @@
 		)
 		(property "Purpose" ""
 			(at 118.11 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805X106K9RAC3317"
+			(at 118.11 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5832,6 +5920,17 @@
 				(justify bottom)
 			)
 		)
+		(property "MPN" "DS1337S"
+			(at 64.77 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "09046a47-63a1-472b-a22d-55a471bdfc31")
 		)
@@ -6087,6 +6186,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 40.64 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "876f3d61-970b-42c7-9558-3917d0ef2af8")
 		)
@@ -6189,6 +6299,17 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 245.11 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "APHBM2012LVBDZGKC"
+			(at 245.11 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6359,6 +6480,17 @@
 		)
 		(property "Purpose" ""
 			(at 30.48 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AK5DAQ1-125.0000T2"
+			(at 30.48 63.5 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6638,6 +6770,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 270.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c8f73c71-8656-42b4-9b11-d80802510b44")
 		)
@@ -6710,6 +6853,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 248.92 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 248.92 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6950,6 +7104,17 @@
 				)
 			)
 		)
+		(property "MPN" "ATMEGA328P-AU"
+			(at 210.82 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "10"
 			(uuid "605b16fa-3f5f-460c-b56d-fef9fa42946e")
 		)
@@ -7122,6 +7287,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 248.92 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "MCU Datalogger"
 				(path "/b6931e11-5ca4-40d2-8041-2a917f2b0362"
@@ -7187,6 +7363,17 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
+			(at 74.93 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 74.93 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7383,6 +7570,17 @@
 				)
 			)
 		)
+		(property "MPN" "C0805X106K9RAC3317"
+			(at 154.94 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "29daefd8-6685-482a-84b3-eb79c3ad5142")
 		)
@@ -7475,6 +7673,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-SNE96L"
+			(at 109.22 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d4585a34-06cc-48fa-91d3-995f8cc37bbe")
 		)
@@ -7559,6 +7768,17 @@
 		)
 		(property "Purpose" ""
 			(at 105.41 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-SNE96L"
+			(at 105.41 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7738,6 +7958,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-SNE96L"
+			(at 245.11 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7b4f091d-8a3f-443c-9b46-9ff0e21529aa")
 		)
@@ -7820,6 +8051,17 @@
 		)
 		(property "Purpose" ""
 			(at 154.94 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-SNE96L"
+			(at 154.94 45.72 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7920,6 +8162,17 @@
 				)
 			)
 		)
+		(property "MPN" "AK5DAQ1-125.0000T2"
+			(at 173.99 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f099ddd6-f624-4404-9136-c925530f8078")
 		)
@@ -8010,6 +8263,17 @@
 				)
 			)
 		)
+		(property "MPN" "C0805X106K9RAC3317"
+			(at 163.83 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "665043d7-7d22-4621-9b77-ce9757492272")
 		)
@@ -8082,6 +8346,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 248.92 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
 			(at 248.92 127 0)
 			(hide yes)
 			(show_name no)

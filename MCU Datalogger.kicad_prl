@@ -25,8 +25,8 @@
       "otherItems": false,
       "pads": false,
       "text": false,
-      "tracks": true,
-      "vias": true,
+      "tracks": false,
+      "vias": false,
       "zones": false
     },
     "visible_items": [
@@ -52,7 +52,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffff7f",
     "zone_display_mode": 1
   },
   "git": {
@@ -95,14 +95,14 @@
       11
     ],
     "col_widths": [
-      294,
+      295,
       279,
       173,
-      120,
+      123,
       173,
       173,
       173,
-      126,
+      131,
       173,
       173,
       173,

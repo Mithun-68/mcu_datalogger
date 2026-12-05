@@ -1358,6 +1358,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 137.16 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "fdb66675-5856-4e19-b0cf-dfc7e90ce78b")
 		)
@@ -1453,6 +1464,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 105.41 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "0ca59682-304b-4a7a-aa8a-8e4be69aa24b")
 		)
@@ -1540,6 +1562,17 @@
 		)
 		(property "Purpose" "GPIO"
 			(at 105.41 117.094 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 105.41 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1650,6 +1683,17 @@
 		)
 		(property "Purpose" "ICSP"
 			(at 139.192 105.664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 138.43 99.06 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
