@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-09-14")
-		(rev "1")
+		(date "2026-12-19")
+		(rev "2")
 	)
 	(lib_symbols
 		(symbol "ATMEGA328P-AU:ATMEGA328P-AU"
@@ -3035,9 +3035,11 @@
 		(color 0 0 0 0)
 		(uuid "ea223837-1edc-42c9-8330-589f5d88d994")
 	)
-	(no_connect
-		(at 226.06 41.91)
-		(uuid "1049bbbf-a0a1-4674-9127-01272e46f43e")
+	(junction
+		(at 227.33 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe2a86e7-3202-4204-9bef-e7fd2c3cab7e")
 	)
 	(no_connect
 		(at 195.58 72.39)
@@ -3333,6 +3335,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 41.91) (xy 227.33 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a98da08-d328-473e-b1d9-0307d9178ded")
+	)
+	(wire
+		(pts
 			(xy 167.64 31.75) (xy 190.5 31.75)
 		)
 		(stroke
@@ -3360,6 +3372,16 @@
 			(type default)
 		)
 		(uuid "59b63674-0672-4e6a-a8ab-3a9e08008cf2")
+	)
+	(wire
+		(pts
+			(xy 227.33 41.91) (xy 227.33 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bddde6b-d739-4700-8f48-5cd54f3d205d")
 	)
 	(wire
 		(pts
@@ -3430,6 +3452,16 @@
 			(type default)
 		)
 		(uuid "6799c1b7-9f9d-48c3-bb21-69b343a81de0")
+	)
+	(wire
+		(pts
+			(xy 227.33 39.37) (xy 226.06 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68165516-1635-4422-94b5-fa17cd1543f5")
 	)
 	(wire
 		(pts
@@ -3793,7 +3825,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 39.37) (xy 226.06 39.37)
+			(xy 231.14 39.37) (xy 227.33 39.37)
 		)
 		(stroke
 			(width 0)
