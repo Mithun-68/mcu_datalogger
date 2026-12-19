@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.3"
     },
-    "CreationDate": "2026-09-23T13:04:34+03:00"
+    "CreationDate": "2026-12-19T22:23:23+02:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "MCU Datalogger",
       "GUID": "4d435520-4461-4746-916c-6f676765722e",
-      "Revision": "1"
+      "Revision": "2"
     },
     "Size": {
       "X": 53.032,
@@ -36,7 +36,7 @@
       "PadToPad": 0.2,
       "PadToTrack": 0.2,
       "TrackToTrack": 0.2,
-      "MinLineWidth": 0.2,
+      "MinLineWidth": 0.25,
       "TrackToRegion": 0.5,
       "RegionToRegion": 0.5
     }
